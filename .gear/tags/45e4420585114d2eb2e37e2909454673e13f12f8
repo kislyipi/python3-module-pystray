@@ -1,0 +1,6 @@
+object 3c86e252174584337c30536cc2a9ddcb0e4c2ae5
+type commit
+tag v0.19.5
+tagger kislyipi <kislyipi@altlinux.org> 1798211458 +0300
+
+Release 0.19.5
